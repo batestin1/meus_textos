@@ -19,5 +19,3 @@ ora, a paz dos peludinhos
 conquistado por gerações
 e gerações, e gerações
 que há muito deixaram de ser peludinhos.
-
-Se aprovar, eu guardo esta versão.
