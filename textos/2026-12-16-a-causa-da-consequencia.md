@@ -8,8 +8,8 @@ todos temos inveja
 do cochilo dos nossos peludinhos.
 alguns, menos sábios,
 vão fazer baderna,
-criar discussões políticas,
-bater panela
+discutir no grupo da família,
+brigar no trânsito
 ou agravar uma crise mundial.
 e pode ser que nada disso
 funcione!
@@ -18,4 +18,6 @@ ora, a paz dos peludinhos
 é um direito evolutivo
 conquistado por gerações
 e gerações, e gerações
-que há muito deixaram de ser peludinhos.
+que há muito perderam os pelinhos
+e ganharam 
+responsabilidades de paizinhos.
