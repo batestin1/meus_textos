@@ -8,11 +8,9 @@ data: 2026-12-04
 - seja lá quem -
 é um gesto de amor.
 aguado, doce, amargo
-ou mesmo descafeinado.
-às vezes se passa com leite,
-em ponto ou expresso,
-e mesmo que tenha pressa,
-ainda assim,
-a gente passa...
- 
-como passa o gosto que fica na boca.
+(ou mesmo descafeinado).
+passar...
+é levar adiante muito mais
+que um cafeinado copo de água quente
+é dizer, na ausência de palavras,
+"bom dia" indefinidamente
