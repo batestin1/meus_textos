@@ -1,5 +1,5 @@
 ---
-titulo: ímpeto como quando do nada para alguma coisa faz acontecer algo que ainda não havia
+titulo: ímpeto
 categoria: Poesia
 data: 2026-12-22
 ---
