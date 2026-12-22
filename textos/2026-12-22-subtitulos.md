@@ -9,4 +9,5 @@ na verdade,
 minha mãe é um ditado,
 na verdade,
 todas as mães são um ditado,
-e nós somos a legenda estragando o significado.
+e nós carregamos suas legendas
+em nossos machucados.
