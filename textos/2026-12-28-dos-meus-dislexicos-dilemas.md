@@ -21,3 +21,4 @@ a certeza que tenho
 deixa a dúvida alinhada à direita,
 como se houvesse
 uma explicação filosófica
+em cada arranjo destas palavras.
